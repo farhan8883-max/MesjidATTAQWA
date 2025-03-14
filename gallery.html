@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gallery Daarulhikam</title>
+        <!-- font awesome cdn link  -->
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+       <!-- custom css file link  -->">
+       <!--aos-->
+       <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+       <link rel="shortcut icon" href="logo.png" type="x-icon">
+        <script src="script.js"></script>
+    </head>
+</head>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600&display=swap");
+* {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  transition: all 0.2s linear;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+html::-webkit-scrollbar {
+  width: 1rem;
+}
+html::-webkit-scrollbar-track {
+  background: #fff;
+}
+html::-webkit-scrollbar-thumb {
+  background: #2597f4;
+  border-radius: 5rem;
+}
+
+section {
+  padding: 5rem 10%;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 4rem;
+  text-transform: capitalize;
+  color: rgb(60, 60, 71);
+}
+.heading span {
+  color: #000000;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 1rem 3rem;
+  cursor: pointer;
+  background: #fff;
+  font-size: 1.7rem;
+  text-transform: capitalize;
+  color: rgb(0, 0, 0);
+  border: 0.2rem solid rgb(0, 236, 16);
+}
+.btn:hover {
+  background: rgb(0, 134, 9);
+  border-color: rgb(0, 134, 9);
+  color: #fff;
+}
+    .navbar1 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #00340200;
+    color: #fff;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    border-radius: 10%;
+}
+
+.navbar1 ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0;
+}
+
+.navbar1 ul li {
+    display: inline;
+}
+
+.navbar1 ul li a {
+  width: 50px; 
+  height: 50px; 
+  background-color: rgb(0, 49, 3); 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  font-size: 16px; 
+  text-align: center; 
+}
+
+.navbar1 ul li a:hover {
+    background-color: rgb(0, 134, 9);
+    transform: translateY(-5px);
+}
+.gallery .gallery-container {
+  padding: 3em;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 2rem;
+  background-color: rgb(0, 134, 9);
+  border-radius: 3em;
+}
+.gallery .gallery-container .box {
+  height: 25rem;
+  overflow: hidden;
+}
+.gallery .gallery-container .box:hover img {
+  transform: scale(1.1);
+}
+.gallery .gallery-container .box img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+     border-radius: 3em;
+}
+@media (max-width: 1200px) {
+  .header .contact-info {
+    padding: 2rem 5%;
+  }
+  .header .navbar {
+    padding: 2rem 5%;
+  }
+  section {
+    padding: 3rem 5%;
+  }
+}
+@media (max-width: 991px) {
+  html {
+    font-size: 55%;
+  }
+  .header .contact-info {
+    padding: 2rem;
+  }
+  .header .navbar {
+    padding: 2rem;
+  }
+  section {
+    padding: 3rem 2rem;
+  }
+}
+</style>
+<body>
+    <section class="gallery" id="gallery">
+
+        <h1 class="heading"> Dokumentasi <span> Mesjid At-taqwa</span> </h1>
+     
+        <div class="gallery-container">
+           <a class="box" href="foto1.jpeg"><img src="foto1.jpeg" alt=""></a>
+           <a class="box" href="foto2.jpeg"><img src="foto2.jpeg" alt=""></a>
+           <a class="box" href="foto3.jpeg"><img src="foto3.jpeg" alt=""></a>
+           <a class="box" href="foto4.jpeg"><img src="foto4.jpeg" alt=""></a>
+           <a class="box" href="S2.png"><img src="S2.png" alt=""></a>
+           <a class="box" href="S9.png"><img src="S9.png" alt=""></a>
+           <a class="box" href="S2.png"><img src="S2.png" alt=""></a>
+           <a class="box" href="S3.png"><img src="S3.png" alt=""></a>
+           <a class="box" href="S4.png"><img src="S4.png" alt=""></a>
+           <a class="box" href="S6.png"><img src="S6.png" alt=""></a>
+           <a class="box" href="S13.png"><img src="S13.png" alt=""></a>
+           <a class="box" href="S8.png"><img src="S8.png" alt=""></a>
+        </div>
+     
+     </section>
+     <nav class="navbar1">
+        <ul>
+          <li><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgb(255, 255, 255);transform: msFilter"><path d="m21.743 12.331-9-10c-.379-.422-1.107-.422-1.486 0l-9 10a.998.998 0 0 0-.17 1.076c.16.361.518.593.913.593h2v7a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-4h4v4a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-7h2a.998.998 0 0 0 .743-1.669z"></path></svg></a></li>
+        </ul>
+    </nav>
+</body>
+</html>
