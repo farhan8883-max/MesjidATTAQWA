@@ -1,270 +1,281 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-   <meta charset="UTF-8">
-   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Mesjid At-taqwa</title>
-   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-   <!-- font awesome cdn link  -->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
-   <!-- custom css file link  -->
-   <link rel="stylesheet" href="style.css">
-   <!--aos-->
-   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-   <link rel="shortcut icon" href="Gambar_Gambar_Vektor_Masjid_Muslim___Elemen_Grafis_PSD_Unduhan_Gratis_-_Pikbest-removebg-preview.png" type="x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#103d32">
+  <meta name="description" content="Website resmi informasi dan kegiatan Masjid At-Taqwa Batam.">
+  <title>Masjid At-Taqwa Batam</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style (2).css">
 </head>
 <body>
-   
-<!-- header section starts  -->
-<header class="header">
-   <nav class="navbar">
-      <a href="#" class="logo">At-taqwa Batam</a>
-      <div class="links">
-         <a href="#home">Home</a>
-         <a href="#about">about</a>
-         <a href="#Profiles">Program</a>
-         <a href="#contact">contact</a>
-      </div>
-      <div id="menu-btn" class="fa fa-bars"></div>
-   </nav>
-</header>
-<!-- header section ends -->
+  <div class="topline"></div>
 
-
-<!-- home section starts  -->
-<section class="home" id="home" >
-
-   <div class="image" data-aos="zoom-in" data-aos-duration="2000">
-      <img src="logo.png" alt="">
-   </div>
-
-   <div class="content" data-aos="zoom-in" data-aos-duration="2000">
-      <h3>Website Mesjid At-taqwa</h3>
-      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit porro, animi labore minima fuga quibusdam nostrum inventore corporis officiis unde tempora exercitationem nihil ipsum? Quaerat sint laudantium eveniet maiores at.</p>
-      <a href="#about" class="tooltip">Read more
-         <span class="tootip-text">Selengkapnya 👀</span>
+  <header class="header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a href="#home" class="brand">
+        <span class="brand-mark"><i class="fa-solid fa-mosque"></i></span>
+        <span><strong>AT-TAQWA</strong><small>MASJID • BATAM</small></span>
       </a>
-   </div>
 
-</section>
-<!-- home section ends -->
+      <button class="menu-toggle" id="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-links">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-
-<!-- fun fact section starts  -->
-<div class="awaw">
-   <h2>Jadwal Sholat</h2>
-   <div class="time-box">
-       <i class="fas fa-calendar-alt"></i>
-       Waktu sekarang: <span id="currentTime"></span>
-   </div>
-   <p id="alertMessage" class="alert"></p>
-   <ul id="prayerList"></ul>
-</div><br><br><br>
-<!-- fun fact section ends -->
-
-<!-- about section starts  -->
-<section class="about" id="about">
-   
-   <div class="content" data-aos="fade-up"
-   data-aos-duration="3000">
-      <h3 style="color: white; font-size: 20px;">Tentang Mesjid AT-TAQWA</h3>
-      <p><p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit porro, animi labore minima fuga quibusdam nostrum inventore corporis officiis unde tempora exercitationem nihil ipsum? Quaerat sint laudantium eveniet maiores at.</p></p>
-      <!-- <a href="registrasi.html" class="tooltip">Pendaftaran
-        <span class="tootip-text">{✔}Click</span>
-      </a> -->
-   </div>
-
-   <div class="image" data-aos="fade-up"
-   data-aos-duration="3000">
-      <img src="WhatsApp Image 2025-03-13 at 17.34.22.jpeg" alt="">
-   </div>
-
-</section>
-
-<!-- about section ends -->
-
-<!-- services section starts  -->
-
-<section class="Profiles" id="Profiles">
-
-   <h1 class="heading"> Program <span> Mesjid At-taqwa</span> </h1>
-
-   <div class="box-container">
-
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000">
-         <img src="Gambar_Gambar_Vektor_Masjid_Muslim___Elemen_Grafis_PSD_Unduhan_Gratis_-_Pikbest-removebg-preview.png" alt="">
-         <h3>TPQ</h3>
-         <p>Taman Pendidikan Al,qur,an</p>
-         <p></p>
-         <p></p>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#jadwal">Jadwal Salat</a>
+        <a href="#program">Program</a>
+        <a href="#aturan">Tata Tertib</a>
+        <a href="#contact" class="nav-cta">Hubungi Kami <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
       </div>
+    </nav>
+  </header>
 
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000" data-aos-delay="200">
-         <img src="Ramadhan Mubarak PNG Transparent, Ramadhan Mubarak Handlettering Sticker, Ramdhan, Ramadan Mubarak, Handlettering PNG Image For Free Download.jpeg" alt="">
-         <h3>Ramadhan</h3>
-         <p>✅Khotmil qur,an</p>
-         <p>✅Kuliah subuh</p>
-         <p></p>
+  <main>
+    <!-- BERANDA -->
+    <section class="hero" id="home">
+      <div class="hero-pattern"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span></span> Rumah ibadah, pusat ilmu, pusat ukhuwah</span>
+          <p class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+          <h1>Menebar Kebaikan,<br><em>Menguatkan</em> Keimanan.</h1>
+          <p class="hero-desc">Selamat datang di Masjid At-Taqwa Batam. Tempat untuk mendekatkan diri kepada Allah, menuntut ilmu, mempererat persaudaraan, dan menumbuhkan kepedulian kepada sesama.</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-gold">Jelajahi Masjid <i class="fa-solid fa-arrow-down"></i></a>
+            <a href="#program" class="btn btn-outline"><i class="fa-solid fa-book-open"></i> Lihat Program</a>
+          </div>
+          <div class="hero-note"><i class="fa-solid fa-heart"></i><span>Memakmurkan masjid, membangun umat.</span></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <div class="arch-inner">
+              <img src="logo.png" alt="Logo Masjid At-Taqwa" onerror="this.style.display='none'; this.parentElement.classList.add('no-logo')">
+              <div class="fallback-mosque"><i class="fa-solid fa-mosque"></i><span>MASJID<br>AT-TAQWA</span></div>
+            </div>
+          </div>
+          <div class="floating-note">
+            <span class="note-icon"><i class="fa-solid fa-star-and-crescent"></i></span>
+            <span><strong>Masjid At-Taqwa</strong><small>Batam, Kepulauan Riau</small></span>
+          </div>
+          <span class="decor decor-one">✦</span><span class="decor decor-two">✧</span>
+        </div>
       </div>
+      <div class="hero-bottom"><span>EST. SPIRIT OF FAITH</span><span class="line"></span><span>IMAN • ILMU • AMAL</span></div>
+    </section>
 
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000" data-aos-delay="400">
-         <img src="Muslim Friends PNG Transparent, Muslim Man Discuss With His Friend, Muslim, Discuss, Friend PNG Image For Free Download.jpeg" alt="">
-         <h3>Kurmas</h3>
-         <p>Kumpulan Remaja Mesjid</p>
-         <p></p>
-         <p></p>
+    <!-- JADWAL SALAT -->
+    <section class="prayer-section section-pad" id="jadwal">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">WAKTU IBADAH</span>
+          <h2>Jadwal <em>Salat</em></h2>
+          <p>Luangkan waktu untuk berhenti sejenak, menenangkan hati, dan memenuhi panggilan-Nya.</p>
+        </div>
+
+        <div class="prayer-panel">
+          <div class="prayer-intro">
+            <div class="prayer-icon"><i class="fa-regular fa-clock"></i></div>
+            <div>
+              <span class="small-label">WAKTU SEKARANG</span>
+              <div class="current-time" id="currentTime">--:--:--</div>
+              <div class="current-date" id="currentDate">Memuat tanggal…</div>
+            </div>
+          </div>
+
+          <div class="prayer-list" id="prayerList">
+            <div class="prayer-item"><span>Subuh</span><strong>04:40</strong></div>
+            <div class="prayer-item"><span>Zuhur</span><strong>12:05</strong></div>
+            <div class="prayer-item"><span>Asar</span><strong>15:25</strong></div>
+            <div class="prayer-item"><span>Magrib</span><strong>18:05</strong></div>
+            <div class="prayer-item"><span>Isya</span><strong>19:15</strong></div>
+          </div>
+
+          <p class="prayer-disclaimer"><i class="fa-solid fa-circle-info"></i> Waktu di atas adalah contoh tampilan. Silakan sesuaikan dengan jadwal resmi salat wilayah Batam yang berlaku.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000" data-aos-delay="600">
-         <img src="The Digital Marketing Revolution _ Tim Mccallan.jpeg" alt="">
-         <h3>Channel</h3>
-         <p>✅Youtube</p>
-         <p>✅Facebook</p>
+    <!-- TENTANG MASJID -->
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image">
+            <img src="WhatsApp Image 2025-03-13 at 17.34.22.jpeg" alt="Suasana Masjid At-Taqwa" onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback')">
+            <div class="image-fallback-content"><i class="fa-solid fa-mosque"></i><span>Masjid At-Taqwa</span></div>
+          </div>
+          <div class="image-caption"><i class="fa-solid fa-location-dot"></i><span>Belian, Batam Kota<br><small>Kepulauan Riau, Indonesia</small></span></div>
+          <div class="ornament-square"></div>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">MENGENAL KAMI</span>
+          <h2>Tentang Masjid<br><em>At-Taqwa</em></h2>
+          <p>Masjid At-Taqwa merupakan tempat ibadah umat Islam untuk melaksanakan salat berjamaah, membaca Al-Qur’an, menimba ilmu agama, dan mempererat silaturahmi antarwarga.</p>
+          <p>Kami berupaya menghadirkan lingkungan masjid yang bersih, nyaman, ramah, dan terbuka bagi kegiatan keagamaan serta sosial yang membawa manfaat bagi masyarakat sekitar.</p>
+
+          <div class="value-list">
+            <div><span><i class="fa-solid fa-check"></i></span><p><strong>Ibadah dengan khusyuk</strong><small>Mengutamakan kenyamanan dan ketertiban beribadah.</small></p></div>
+            <div><span><i class="fa-solid fa-check"></i></span><p><strong>Belajar sepanjang hayat</strong><small>Mendukung kegiatan mengaji dan kajian Islam.</small></p></div>
+            <div><span><i class="fa-solid fa-check"></i></span><p><strong>Mempererat ukhuwah</strong><small>Membangun kepedulian dan kebersamaan umat.</small></p></div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000" data-aos-delay="800">
-         <img src="Premium Vector _ Muslim Prayer Islamic Vector Illustration.jpeg" alt="">
-         <h3>Pengajian</h3>
-         <p>▪ Majlis Ta,lim Athafunnisa</p>
+    <!-- PROGRAM -->
+    <section class="program-section section-pad" id="program">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">TUMBUH BERSAMA</span>
+          <h2>Program & <em>Kegiatan</em></h2>
+          <p>Beragam kegiatan untuk mendekatkan diri kepada Allah, menambah ilmu, dan memperkuat kebersamaan.</p>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-book-quran"></i></div><span class="card-number">01</span><h3>Taman Pendidikan Al-Qur’an</h3><p>TPQ membantu anak-anak mengenal huruf hijaiyah, belajar membaca Al-Qur’an, dan menanamkan akhlak Islami sejak dini.</p><a href="#contact" aria-label="Tanya tentang TPQ">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-moon"></i></div><span class="card-number">02</span><h3>Kegiatan Ramadan</h3><p>Menghidupkan bulan Ramadan melalui khotmil Qur’an, kuliah subuh, dan kegiatan ibadah yang mempererat ukhuwah.</p><a href="#contact" aria-label="Tanya tentang kegiatan Ramadan">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-people-group"></i></div><span class="card-number">03</span><h3>KURMAS</h3><p>Kumpulan Remaja Masjid menjadi ruang bagi generasi muda untuk belajar, berkolaborasi, dan berkontribusi dalam kegiatan positif.</p><a href="#contact" aria-label="Tanya tentang KURMAS">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-chalkboard-user"></i></div><span class="card-number">04</span><h3>Pengajian & Majelis Taklim</h3><p>Kegiatan untuk menambah pemahaman agama, memperbaiki akhlak, dan mempererat silaturahmi jamaah, termasuk Majelis Ta’lim Athafunnisa.</p><a href="#contact" aria-label="Tanya tentang pengajian">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-calendar-days"></i></div><span class="card-number">05</span><h3>Peringatan Hari Besar Islam</h3><p>Penyelenggaraan PHBI menjadi sarana mengenang peristiwa penting dalam Islam dan mengambil pelajaran untuk kehidupan sehari-hari.</p><a href="#contact" aria-label="Tanya tentang PHBI">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+          <article class="program-card"><div class="program-icon"><i class="fa-solid fa-bullhorn"></i></div><span class="card-number">06</span><h3>Informasi & Media</h3><p>Ikuti informasi kegiatan, pengumuman, dan dokumentasi masjid melalui kanal media sosial resmi yang dikelola pengurus.</p><a href="#contact" aria-label="Tanya tentang media sosial">Informasi kegiatan <i class="fa-solid fa-arrow-right"></i></a></article>
+        </div>
       </div>
+    </section>
 
-      <div class="box" data-aos="zoom-in-left" data-aos-duration="3000" data-aos-delay="1000">
-         <img src="Islamic Mosque In Ramdan Icon Image PNG Images _ PSD Free Download - Pikbest.jpeg" alt="">
-         <h3>Penyelanggaran PHBI</h3>
+    <!-- TATA TERTIB: KARTU PEMBUKA MODAL -->
+    <section class="rules-section section-pad" id="aturan">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">ADAB DI RUMAH ALLAH</span>
+          <h2>Jaga Adab, Jaga <em>Kenyamanan</em></h2>
+          <p>Mari bersama-sama menjaga masjid agar tetap bersih, tenang, aman, dan nyaman untuk semua jamaah.</p>
+        </div>
+
+        <div class="rules-grid">
+          <button type="button" class="rules-card allowed rules-trigger" data-modal="modal-anjuran" aria-haspopup="dialog">
+            <div class="rules-card-head">
+              <span class="rules-icon"><i class="fa-solid fa-check"></i></span>
+              <div><span class="small-label">PANDUAN JAMAAH</span><h3>Hal yang Dianjurkan</h3></div>
+            </div>
+            <p>Adab dan kebiasaan baik untuk menjaga kenyamanan beribadah.</p>
+            <span class="modal-link">Lihat panduan <i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+
+          <button type="button" class="rules-card prohibited rules-trigger" data-modal="modal-larangan" aria-haspopup="dialog">
+            <div class="rules-card-head">
+              <span class="rules-icon"><i class="fa-solid fa-xmark"></i></span>
+              <div><span class="small-label">MOHON DIHINDARI</span><h3>Hal yang Tidak Diperkenankan</h3></div>
+            </div>
+            <p>Hal-hal yang perlu diperhatikan agar masjid tetap tertib dan nyaman.</p>
+            <span class="modal-link">Lihat panduan <i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+        </div>
+
+        <p class="rules-note"><i class="fa-solid fa-circle-info"></i> Tata tertib ini dapat disesuaikan dengan kebijakan resmi pengurus/DKM Masjid At-Taqwa.</p>
       </div>
-   </div>
+    </section>
 
-</section>
-
-<div class="peor">
-   <div class="slider" id="cardContainer"></div>
-</div>
-
-
-<!-- services section ends -->
-
-<!-- gallery section starts  -->
-
-<!-- facilities section starts  -->
-<section class="facilities">
-
-   <h1 class="heading"> AKTIVITAS YANG DI BOLEHKAN DAN TIDAK</h1>
-
-   <div class="box-container">
-
-      <div class="box" data-aos="fade-down" data-aos-duration="3000">
-         <img src="p20.jpg" alt="">
-         <h3>AKTIVITAS YANG BOLEH DI LAKUKAN ✅</h3>
-         <button id="openModals">Lihat</button>
+    <!-- MODAL HAL YANG DIANJURKAN -->
+    <div class="rules-modal" id="modal-anjuran" role="dialog" aria-modal="true" aria-labelledby="judul-anjuran" aria-hidden="true">
+      <div class="rules-modal-box">
+        <button type="button" class="modal-close" aria-label="Tutup modal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-heading">
+          <span class="rules-icon"><i class="fa-solid fa-check"></i></span>
+          <div><span class="small-label">PANDUAN JAMAAH</span><h3 id="judul-anjuran">Hal yang Dianjurkan</h3></div>
+        </div>
+        <ul class="modal-list">
+          <li>Kenakan pakaian yang bersih, sopan, dan menutup aurat.</li>
+          <li>Jaga kebersihan dan buang sampah pada tempatnya.</li>
+          <li>Simpan barang berharga dengan baik dan tetap waspada.</li>
+          <li>Dahulukan kaki kanan saat masuk masjid dan baca doa masuk.</li>
+          <li>Laksanakan salat Tahiyatul Masjid ketika memenuhi ketentuannya.</li>
+          <li>Gunakan waktu dengan berzikir, membaca Al-Qur’an, berdoa, atau mengikuti kajian.</li>
+          <li>Bantu anak-anak agar tetap tertib dan menghormati jamaah lain.</li>
+          <li>Dahulukan kaki kiri saat keluar masjid dan baca doa keluar.</li>
+        </ul>
+        <button type="button" class="btn btn-gold modal-done">Saya Mengerti</button>
       </div>
+    </div>
 
-      <div class="box" data-aos="fade-down" data-aos-duration="3000">
-         <img src="p20.jpg" alt="">
-         <h3>AKTIVITAS YANG TIDAK BOLEH DI LAKUKAN ❌</h3>
-         <button id="openModal">Lihat</button>
+    <!-- MODAL HAL YANG TIDAK DIPERKENANKAN -->
+    <div class="rules-modal" id="modal-larangan" role="dialog" aria-modal="true" aria-labelledby="judul-larangan" aria-hidden="true">
+      <div class="rules-modal-box">
+        <button type="button" class="modal-close" aria-label="Tutup modal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-heading">
+          <span class="rules-icon"><i class="fa-solid fa-xmark"></i></span>
+          <div><span class="small-label">MOHON DIHINDARI</span><h3 id="judul-larangan">Hal yang Tidak Diperkenankan</h3></div>
+        </div>
+        <ul class="modal-list">
+          <li>Hindari aktivitas makan, minum, atau tidur di ruang salat kecuali sesuai ketentuan pengurus dan keperluan yang dibenarkan.</li>
+          <li>Jangan berbicara keras, bernyanyi, atau membuat kegaduhan.</li>
+          <li>Jangan bergunjing, menyebarkan aib, atau melakukan tindakan yang merugikan orang lain.</li>
+          <li>Atur ponsel ke mode senyap saat beribadah.</li>
+          <li>Jangan meludah atau mengotori area masjid.</li>
+          <li>Jika kehilangan barang, hubungi pengurus atau petugas keamanan.</li>
+          <li>Jangan membawa benda berbahaya atau hewan ke area masjid tanpa izin pengurus.</li>
+        </ul>
+        <button type="button" class="btn btn-gold modal-done">Saya Mengerti</button>
       </div>
-   </div>
-</section>
-<div id="myModal" class="modal">
-   <div class="modal-content">
-      <div style="display: flex; justify-content: flex-end;">
-         <span class="close">&times;</span>
+    </div>
+
+    <!-- KONTAK -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <span class="eyebrow">SILATURAHMI</span>
+          <h2>Ada pertanyaan atau ingin ikut <em>berkegiatan?</em></h2>
+          <p>Silakan hubungi pengurus Masjid At-Taqwa untuk mendapatkan informasi kegiatan, jadwal pengajian, dan program jamaah.</p>
+        </div>
+
+        <div class="contact-details">
+          <a href="tel:082172284440"><span><i class="fa-solid fa-phone"></i></span><div><small>TELEPON</small><strong>0821-7228-4440</strong></div></a>
+          <div><span><i class="fa-solid fa-location-dot"></i></span><div><small>LOKASI</small><strong>Belian, Batam Kota, Kepulauan Riau 29465</strong></div></div>
+          <a href="https://www.facebook.com/profile.php?id=100014742074587" target="_blank" rel="noopener noreferrer"><span><i class="fa-brands fa-facebook-f"></i></span><div><small>MEDIA SOSIAL</small><strong>Facebook Masjid At-Taqwa</strong></div></a>
+        </div>
       </div>
-      <div class="rekap">
-         <h2 style="font-size: 20px;">AKTIVITAS YANG TIDAK BOLEH DI LAKUKAN 👎</h2><br><br>
-         <ul>
-             <li>❌Tidak boleh tidur, makan dan minum dimasjid melainkan untuk tujuan i'tikaf. Jika ingin makan minum bersama (botram), dan tidur silahkan gunakan kawasan koridor luar masjid.</li>
-             <li>❌Tidak boleh bersyair, bernyanyi, ataupun bersuara terlalu keras dan berisik di dalam masjid.</li>
-             <li>❌Tidak membuat keributan di masjid (didalam masjid ataupun kawasan luar masjid).</li>
-             <li>❌Tidak boleh berbuat maksiat dan bergunjing terkait aib orang lain di masjid.</li>
-             <li>❌Ketika melakukan aktifitas ibadah, nonaktifkan atau silent handphone Anda.</li>
-             <li>❌TIdak boleh meludah di dalam masjid.</li>
-             <li>❌Tidak boleh mengumumkan barang hilang di masjid. Cukup koordinasi dengan DKM masjid atau satpam masjid jika terjadi kehilangan barang.</li>
-             <li>❌Tidak boleh membawa sejata tajam/senjata api/barang yang berbahaya/hewan perliharaan/hewan bernajis ke masjid.</li>
-         </ul>
-     </div>
-   </div>
-</div>
-<div id="myModals" class="modals">
-   <div class="modal-contents">
-       <span class="closes">&times;</span>
-       <div class="rekap">
-         <h2 style="font-size: 20px;">AKTIVITAS YANG BOLEH DI LAKUKAN 👍</h2><br><br>
-         <ul>
-             <li>✅Memakai Pakaian yang bersih, suci dan menutup aurat (Q.S Al-Araf: 31).</li>
-             <li>✅Menjaga Kebersihan Masjid, tidak meludah di sembarang tempat & Membuang sampah ke tempatnya.</li>
-             <li>✅Menjaga barang bawaan berharga Anda masing-masing</li>
-             <li>✅Mendahulukan kaki kanan ketika masuk dan panjatkan doa "Allahummaftakhliii ‘abwaaaba rakhmatika".</li>
-             <li>✅Menegakkan Shalat Sunnah Tahiyatul Masjid 2 Rakaat sebelum duduk (HR. Muslim)</li>
-             <li>✅Berwudhu, berdoa, berdzikir, bermunajat, membaca Al-Quran, bershalawat, kajian islam sambil menunggu shalat fardhu 5 waktu.</li>
-             <li>✅Jika Anda membawa anak-anak, dapat dibantu untuk tertib di dalam masjid.</li>
-             <li>✅Keluar masjid dengan kaki kiri lalu mengucapkan doa keluar masjid “Allahumma shalli wa sallim’alaa muhammadin wa ‘alaa aali muhammadin, allahumma inna ‘as’aluka minfadlika”
-            </li>
-         </ul>
-     </div>
-   </div>
-</div>
+    </section>
+  </main>
 
-<section class="footer">
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-mark"><i class="fa-solid fa-mosque"></i></span>
+        <span><strong>AT-TAQWA</strong><small>MASJID • BATAM</small></span>
+      </a>
+      <p>Memakmurkan masjid, menumbuhkan iman, dan merawat ukhuwah.</p>
+      <a class="back-top" href="#home" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
 
-   <div class="box-container">
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Masjid At-Taqwa Batam</span>
+      <span>Dibangun dengan niat baik dan semangat kebersamaan.</span>
+    </div>
 
-      <div class="box">
-         <h3>quick links</h3>
-         <a class="link" href="#home"> <i class="fas fa-angle-right"></i> home</a>
-         <a class="link" href="#about"> <i class="fas fa-angle-right"></i> about</a>
-         <a class="link" href="#Profiles"> <i class="fas fa-angle-right"></i> Program</a>
-         <a class="link" href="gallery.html"> <i class="fas fa-angle-right"></i> gallery</a>
+    <!-- TULISAN BERJALAN -->
+    <div class="marquee-bar" aria-label="Pesan Masjid At-Taqwa">
+      <div class="marquee-track">
+        <span><i class="fa-solid fa-mosque"></i> Memakmurkan Masjid, Menguatkan Iman</span>
+        <span><i class="fa-solid fa-heart"></i> Menjaga Ukhuwah dan Kepedulian Sesama</span>
+        <span><i class="fa-solid fa-book-open"></i> Iman • Ilmu • Amal</span>
+        <span><i class="fa-solid fa-moon"></i> Mari Ramaikan Masjid At-Taqwa</span>
+        <span aria-hidden="true"><i class="fa-solid fa-mosque"></i> Memakmurkan Masjid, Menguatkan Iman</span>
+        <span aria-hidden="true"><i class="fa-solid fa-heart"></i> Menjaga Ukhuwah dan Kepedulian Sesama</span>
+        <span aria-hidden="true"><i class="fa-solid fa-book-open"></i> Iman • Ilmu • Amal</span>
+        <span aria-hidden="true"><i class="fa-solid fa-moon"></i> Mari Ramaikan Masjid At-Taqwa</span>
       </div>
+    </div>
+  </footer>
 
-      <div class="box">
-         <h3>contact info</h3>
-         <a href="#" class="link"> <i class="fas fa-phone"></i>082172284440 </a>
-         <a href="#" class="link"> <i class="fas fa-envelope"></i> #@gmail.com </a>
-         <a href="#" class="link"> <i class="fas fa-map"></i> Kecamatan Belian, Kepulauan Riau, Batam Kota, Batam City, Riau Islands 29465</a>
-      </div>
-
-      <div class="box">
-         <div class="share">
-            <marquee class="mantap"  direction="right">Sosial media 🤳</marquee>
-            <a href="https://www.facebook.com/profile.php?id=100014742074587" class="fab fa-facebook-f"></a>
-            <a href="https://whatsapp.com/082172313485" class="fab fa-whatsapp"></a>
-            <a href="#" class="fab fa-instagram"></a>
-            <a href="#" class="fab fa-youtube"></a>
-         </div>
-      </div>
-      <!-- https://www.facebook.com/yusufsubhanofficial/?_rdr -->
-
-   </div>
-
-   
-
-   <div class="credit"> created by <span>Mesjid AT-TAQWA</span> | all rights reserved! </div>
-
-</section>
-
-<!-- footer section ends -->
-
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script>
-
-<!-- custom js file link  -->
-<script src="script.js"></script>
-
-<script>
-   lightGallery(document.querySelector('.gallery .gallery-container'));
-</script>
-
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-   AOS.init();
-</script>
-<script src="jecquery.js"></script>
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="jjj.js"></script>
-
+  <script src="script (1).js"></script>
 </body>
 </html>
